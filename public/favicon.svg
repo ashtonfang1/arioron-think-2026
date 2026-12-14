@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#efe8da"/>
+  <circle cx="32" cy="32" r="26" fill="#8e2f22"/>
+  <circle cx="32" cy="32" r="21" fill="none" stroke="#f3e7cf" stroke-opacity=".55" stroke-width="1.5" stroke-dasharray="2 3"/>
+  <text x="32" y="39" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="20" fill="#f3e7cf" letter-spacing="1">IC</text>
+</svg>

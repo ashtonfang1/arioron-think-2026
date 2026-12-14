@@ -1,0 +1,15 @@
+React 18
+TypeScript
+Vite
+CSS
+localStorage
+Self-hosted webfonts
+SVG icons
+Responsive design
+Keyboard accessibility
+AI image generation
+Playwright
+AI-assisted development
+Game design
+Single-player game
+Deterministic rivals

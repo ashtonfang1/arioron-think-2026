@@ -1,0 +1,75 @@
+1
+00:00:04,000 --> 00:00:09,592
+Every court game asks who you can trust. This one shows you the answer before you choose.
+
+2
+00:00:10,092 --> 00:00:14,652
+The Iron Council is a single-player game of power and betrayal.
+
+3
+00:00:15,152 --> 00:00:24,008
+Six rivals, ten sittings, one chair. One motion a round: an alliance, a marriage, a war — or a knife.
+
+4
+00:00:24,258 --> 00:00:27,690
+Five minutes, in the browser, no sign-up.
+
+5
+00:00:28,190 --> 00:00:34,766
+Each rival has a temper, a treasury, an army — and one private number: trust in you.
+
+6
+00:00:35,016 --> 00:00:39,456
+Positive trust is worth points at the end. Grudges are not.
+
+7
+00:00:39,706 --> 00:00:42,922
+That one rule makes every promise an investment.
+
+8
+00:00:43,422 --> 00:00:47,358
+Before I commit, the game tells me the exact price.
+
+9
+00:00:47,608 --> 00:00:57,136
+A marriage pact: eight renown, five faith, six gold, and thirty-five trust. Nothing is hidden. That is the whole design.
+
+10
+00:00:57,636 --> 00:01:01,692
+Here is the trick. The rivals are not a language model.
+
+11
+00:01:01,942 --> 00:01:12,070
+Each has a temper, and a table of weights over twelve motions. The weights move with the state: a thin treasury, a pact, a grudge, your weakness.
+
+12
+00:01:12,570 --> 00:01:20,370
+The dossier prints the same weights the game rolls against. An opponent can keep secrets. The interface cannot.
+
+13
+00:01:20,620 --> 00:01:28,060
+The final score is printed too: power, plus positive trust, minus betrayals and caught bluffs.
+
+14
+00:01:28,560 --> 00:01:31,728
+A pact is worth keeping — until it is not.
+
+15
+00:01:31,978 --> 00:01:38,266
+Breaking one costs forty-five trust instead of twenty-eight, and twenty-five score points.
+
+16
+00:01:38,516 --> 00:01:42,116
+The hall goes silent, and the nobility remembers.
+
+17
+00:01:52,616 --> 00:02:00,224
+The result sheet keeps the whole story: the verdict, the score line by line, and one mark for every round.
+
+18
+00:02:00,474 --> 00:02:02,658
+Then a new court, if you dare.
+
+19
+00:02:02,908 --> 00:02:12,508
+The Iron Council. Original names, original plates, deterministic rivals you can read. Built for Arioron Think 2026.
