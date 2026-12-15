@@ -17,13 +17,13 @@ step 4 (Additional details), then press **Submit**.
 | **Built with** | The 15 lines in `built-with.txt`, one tag at a time |
 | **Try it out links** | Both links in `links.md`: the live demo, then the GitHub repo |
 | **Project media → Image gallery** | One download: `iron-council-gallery.zip` (nine JPGs, 3.2 MB). Steps and upload order: `media/README.md`. `01-front-page.jpg` goes first (thumbnail) |
-| **Video demo link** | Upload `video/iron-council-demo.mp4` (2:18, 1080p, 43 MB) to YouTube as Unlisted or Public, add `video/iron-council-demo.srt` as subtitles, then paste the link. Title and description are in `video/README.md` |
+| **Video demo link** | Download the **4K master** `video/iron-council-demo-4k.mp4` (3840×2160, 303.6 MB) from the release link in `video/README.md`, upload it to YouTube as Unlisted or Public, wait for the 2160p version to finish processing, add `video/iron-council-demo.srt` as subtitles, then paste the link. Do not upload the 43 MB 1080p copy. Title, description and steps are in `video/README.md` |
 
 ## Before you press submit
 
 - [ ] The live link opens in a private window, with no account.
 - [ ] A fresh run starts, plays a turn and shows a result.
-- [ ] The video is 2 to 3 minutes long (it is 2:18), and its link works in a private window.
+- [ ] The video is 2 to 3 minutes long (it is 2:18), the YouTube quality menu offers **2160p**, it looks sharp in fullscreen and theatre mode, and the link works in a private window.
 - [ ] The first gallery image is `01-front-page.jpg`. The order tells the story.
 - [ ] Both **Try it out** links open in a private window: the live demo and the GitHub repo.
 - [ ] Every name, house and plate is original. No show art, logos or footage.
@@ -41,10 +41,10 @@ step 4 (Additional details), then press **Submit**.
 
 ## What was checked
 
-- The live site, the GitHub repo and the raw video link returned HTTP 200 on 15 Dec 2026. The code and video are on `main`.
+- The live site, the GitHub repo, the raw compact video link and the 4K master release link returned HTTP 200 on 15 Dec 2026. The code, docs and compact 1080p copy are on `main`; the 4K master is a GitHub Releases asset.
 - `npm run build` passes. `npm run verify:preview` passes all 12 motions and both random branches.
 - A full run was played to the end: score **266**, standing **1 of 7**, "You take the throne".
-- The recorded demo run finished at **305**, standing **1 of 7**, with **1 betrayal**. The video is 1920×1080, 30 fps, 2:18, 43 MB, −16.6 LUFS, true peak −1.5 dB, with the calm en-US-AndrewNeural voice at −12%.
+- The recorded demo run finished at **305**, standing **1 of 7**, with **1 betrayal**. The 4K master (`video/iron-council-demo-4k.mp4`) is 3840×2160, 30 fps, 2:18.03 (4141 frames), H.264 High@5.1, BT.709, video 17.3 Mbps, 303.6 MB, AAC-LC stereo 48 kHz, −14.0 LUFS, true peak −3.0 dBFS. It decodes with no errors and stays within 0.07 s of the 1080p cut. The compact 1080p copy is 2:18, 43 MB, −16.6 LUFS, true peak −1.5 dB. The voice is the calm en-US-AndrewNeural at −12%.
 - The cut is motion-first: animated title, map, rival cards, weights/score, verdict seal and end card; live site sections; no static slideshow sections. The motion is warm and smooth: no bounce, no rotation, no camera shake, soft fades and a warm grade.
 - The screenshots in `media/` come from that live site at 3:2. Every image is a JPEG under 1 MB,
   well under the 5 MB limit.

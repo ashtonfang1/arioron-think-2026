@@ -1,9 +1,10 @@
-# Demo video — motion-first cut (v9)
+# Demo video — motion-first cut (4K master)
 
-**File:** `video/iron-council-demo.mp4`
+**4K master:** `video/iron-council-demo-4k.mp4` — 3840×2160 · 30 fps · H.264 High@5.1 · BT.709 · video 17.3 Mbps · 303.6 MB · [GitHub Releases](https://github.com/ashtonfang1/arioron-think-2026/releases/download/demo-4k-master/iron-council-demo-4k.mp4)
+**Compact copy:** `video/iron-council-demo.mp4` — 1920×1080 · 30 fps · H.264 High + AAC · 43 MB
 **Subtitles:** `video/iron-council-demo.srt`
-**Length:** 2:18 · 1920×1080 · 30 fps · H.264 High + AAC · 43 MB
-**Loudness:** −16.6 LUFS · true peak −1.5 dB
+**Length:** 2:18.03 · 30 fps · 4141 frames
+**Loudness:** 4K master −14.0 LUFS · true peak −3.0 dB (compact copy −16.6 LUFS · true peak −1.5 dB)
 **Voice:** en-US-AndrewNeural at −12% (free Microsoft Edge neural voice), calm and conversational.
 **Run on screen:** 305 points, standing 1 of 7, 1 betrayal, "You take the throne".
 **Poster:** `video/poster.jpg` (the Crown Kept verdict ring at 1:53.9).
@@ -197,14 +198,15 @@ footer "Original game, art and code · Arioron Think 2026". Fade to ink. Music o
 All music and effects are original and made for this cut: a quiet A minor / F / C / G pad,
 a low drone, a slow heartbeat, paper whooshes at the cuts, and seal thumps at the title,
 marriage, board shift, score total, verdict and end seal. No outside samples. The voice is
-en-US-AndrewNeural at −12%. Mixed to −16.6 LUFS, true peak −1.5 dB.
+en-US-AndrewNeural at −12%. Mixed to −14.0 LUFS, true peak −3.0 dB on the 4K master (−16.6 LUFS, true peak −1.5 dB on the compact 1080p copy).
 
 ## Upload
 
-1. Upload the MP4 to YouTube. Choose **Unlisted** or **Public**. Vimeo works too.
+1. Download the 4K master (`video/iron-council-demo-4k.mp4`, 303.6 MB) from the release link above and upload it to YouTube from a computer browser. Choose **Unlisted** or **Public**. Do not upload the 43 MB 1080p copy. Vimeo works too.
 2. Title: `The Iron Council — 2-minute demo (Arioron Think 2026)`.
 3. Upload `video/iron-council-demo.srt` as subtitles. The SRT carries the full narration.
-4. Paste the link in the Devpost **Video demo link** field.
-5. Check the link in a private window.
+4. Wait for the 2160p version to finish processing. In the player's quality menu choose **2160p** and check fullscreen and theatre mode.
+5. Paste the link in the Devpost **Video demo link** field (replace the old link if you already pasted one).
+6. Check the link in a private window and confirm that 2160p is offered.
 
 `video/poster.jpg` is the Crown Kept verdict ring. Use it as the thumbnail if YouTube asks.

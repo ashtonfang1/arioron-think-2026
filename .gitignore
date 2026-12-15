@@ -2,3 +2,6 @@ node_modules/
 dist/
 .video/
 *.tsbuildinfo
+
+# 304 MB 4K master: too large for git, hosted in GitHub Releases (tag demo-4k-master)
+submission/video/iron-council-demo-4k.mp4
