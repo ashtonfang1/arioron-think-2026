@@ -17,7 +17,7 @@ step 4 (Additional details), then press **Submit**.
 | **Built with** | The 15 lines in `built-with.txt`, one tag at a time |
 | **Try it out links** | Both links in `links.md`: the live demo, then the GitHub repo |
 | **Project media → Image gallery** | One download: `iron-council-gallery.zip` (nine JPGs, 3.2 MB). Steps and upload order: `media/README.md`. `01-front-page.jpg` goes first (thumbnail) |
-| **Video demo link** | Upload a **4K** file to YouTube as Unlisted or Public: the 4K master `video/iron-council-demo-4k-master.mp4` (3840×2160, 303.6 MB, kept in `submission/video/` in the workspace) is best; the GitHub 4K copy `video/iron-council-demo-4k.mp4` (77.8 MB) also works. Wait for processing to finish, open the quality menu, confirm **2160p** is offered, add `video/iron-council-demo.srt` as subtitles, then paste the link. Do not upload the 44.2 MB 1080p copy. Full table, title, description and steps: `video/README.md` |
+| **Video demo link** | Upload a **4K** file to YouTube as Unlisted or Public. Both 4K files already carry the title, description, tags, 9 chapters and English captions inside the MP4. **Best:** [4K master on AnonDrop](https://anondrop.net/lci4cdvhg2z6mvxdgi5a) (303.6 MB; also in `submission/video/iron-council-demo-4k-master.mp4`). **GitHub 4K copy:** `video/iron-council-demo-4k.mp4` (77.8 MB). After upload, wait for processing, confirm **2160p** is offered, then paste the YouTube link. Do not upload the 44.2 MB 1080p copy. Details: `video/README.md` |
 
 ## Before you press submit
 
@@ -41,10 +41,10 @@ step 4 (Additional details), then press **Submit**.
 
 ## What was checked
 
-- The live site, the GitHub repo and the raw video links returned HTTP 200 on 15 Dec 2026. The code, docs and both GitHub video copies are on `main`. The 4K master stays in the workspace because it is above GitHub's 100 MB file limit.
+- The live site, the GitHub repo, both raw video links, the AnonDrop master page and its direct download link returned HTTP 200 on 15 Dec 2026. The master downloaded from AnonDrop was byte-identical to the local file. The code, docs and both GitHub video copies are on `main`. The 4K master stays out of git because it is above GitHub's 100 MB file limit; it is in the workspace and on AnonDrop.
 - `npm run build` passes. `npm run verify:preview` passes all 12 motions and both random branches.
 - A full run was played to the end: score **266**, standing **1 of 7**, "You take the throne".
-- The recorded demo run finished at **305**, standing **1 of 7**, with **1 betrayal**. The 4K master (`video/iron-council-demo-4k-master.mp4`) is 3840×2160, 30 fps, 2:18.03 (4141 frames), H.264 High@5.1, BT.709, video 17.3 Mbps, 303.6 MB, AAC-LC stereo 48 kHz, −14.0 LUFS, true peak −3.0 dBFS. The 4K copy on GitHub (`video/iron-council-demo-4k.mp4`) is 77.8 MB, video 4.3 Mbps, with the same audio stream and loudness. Both decode with no errors and stay within 0.07 s of the 1080p cut. The compact 1080p copy is 2:18, 44.2 MB, −16.6 LUFS, true peak −1.5 dB. The voice is the calm en-US-AndrewNeural at −12%.
+- The recorded demo run finished at **305**, standing **1 of 7**, with **1 betrayal**. The YouTube-ready 4K master (`video/iron-council-demo-4k-master.mp4`) is 3840×2160, 30 fps, 2:18.03 (4141 frames), H.264 High@5.1, BT.709, video 17.3 Mbps, 303.6 MB, AAC-LC stereo 48 kHz, −14.0 LUFS, true peak −3.0 dBFS. The YouTube-ready 4K copy on GitHub (`video/iron-council-demo-4k.mp4`) is 77.8 MB, video 4.3 Mbps, with the same audio stream and loudness. Both carry the title, description with 9 chapter timestamps, 17 tags, 9 chapters and an English subtitle track (19 cues) embedded in the MP4; their picture and sound bitstreams match the files before that information was added. Both decode with no errors and stay within 0.07 s of the 1080p cut. The compact 1080p copy is 2:18, 44.2 MB, −16.6 LUFS, true peak −1.5 dB, with no embedded captions. The voice is the calm en-US-AndrewNeural at −12%.
 - The cut is motion-first: animated title, map, rival cards, weights/score, verdict seal and end card; live site sections; no static slideshow sections. The motion is warm and smooth: no bounce, no rotation, no camera shake, soft fades and a warm grade.
 - The screenshots in `media/` come from that live site at 3:2. Every image is a JPEG under 1 MB,
   well under the 5 MB limit.
