@@ -16,7 +16,7 @@ step asks, then press **Submit** on the last step.
 | **Project story → About the project** | The whole of `about.md` |
 | **Built with** | The 15 lines in `built-with.txt`, one tag at a time |
 | **Try it out links** | Both links in `links.md`: the live demo, then the GitHub repo |
-| **Project media → Image gallery** | The nine images in `media/`, in the order in `media/README.md`. Upload `01-front-page.jpg` first |
+| **Project media → Image gallery** | Download `iron-council-gallery.zip` once, unzip it, and upload the nine JPGs together in Devpost. Order and captions: `media/README.md`. `01-front-page.jpg` goes first (thumbnail) |
 | **Video demo link** | Upload `video/iron-council-demo.mp4` (2:18, 1080p, 43 MB) to YouTube as Unlisted or Public, add `video/iron-council-demo.srt` as subtitles, then paste the link. Title and description are in `video/README.md` |
 
 ## Before you press submit
