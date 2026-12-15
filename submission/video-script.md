@@ -1,10 +1,11 @@
 # Demo video — motion-first cut (4K master)
 
-**4K master:** `video/iron-council-demo-4k.mp4` — 3840×2160 · 30 fps · H.264 High@5.1 · BT.709 · video 17.3 Mbps · 303.6 MB · [GitHub Releases](https://github.com/ashtonfang1/arioron-think-2026/releases/download/demo-4k-master/iron-council-demo-4k.mp4)
+**4K master:** `video/iron-council-demo-4k-master.mp4` — 3840×2160 · 30 fps · H.264 High@5.1 · BT.709 · video 17.3 Mbps · 303.6 MB (above GitHub's 100 MB limit; link in chat)
+**4K copy in repo:** `video/iron-council-demo-4k.mp4` — 3840×2160 · 30 fps · H.264 High@5.1 · BT.709 · video 4.2 Mbps · 77.8 MB
 **Compact copy:** `video/iron-council-demo.mp4` — 1920×1080 · 30 fps · H.264 High + AAC · 43 MB
 **Subtitles:** `video/iron-council-demo.srt`
 **Length:** 2:18.03 · 30 fps · 4141 frames
-**Loudness:** 4K master −14.0 LUFS · true peak −3.0 dB (compact copy −16.6 LUFS · true peak −1.5 dB)
+**Loudness:** 4K master and 4K copy −14.0 LUFS · true peak −3.0 dB (compact copy −16.6 LUFS · true peak −1.5 dB)
 **Voice:** en-US-AndrewNeural at −12% (free Microsoft Edge neural voice), calm and conversational.
 **Run on screen:** 305 points, standing 1 of 7, 1 betrayal, "You take the throne".
 **Poster:** `video/poster.jpg` (the Crown Kept verdict ring at 1:53.9).
@@ -198,11 +199,11 @@ footer "Original game, art and code · Arioron Think 2026". Fade to ink. Music o
 All music and effects are original and made for this cut: a quiet A minor / F / C / G pad,
 a low drone, a slow heartbeat, paper whooshes at the cuts, and seal thumps at the title,
 marriage, board shift, score total, verdict and end seal. No outside samples. The voice is
-en-US-AndrewNeural at −12%. Mixed to −14.0 LUFS, true peak −3.0 dB on the 4K master (−16.6 LUFS, true peak −1.5 dB on the compact 1080p copy).
+en-US-AndrewNeural at −12%. Mixed to −14.0 LUFS, true peak −3.0 dB on both 4K files (−16.6 LUFS, true peak −1.5 dB on the compact 1080p copy).
 
 ## Upload
 
-1. Download the 4K master (`video/iron-council-demo-4k.mp4`, 303.6 MB) from the release link above and upload it to YouTube from a computer browser. Choose **Unlisted** or **Public**. Do not upload the 43 MB 1080p copy. Vimeo works too.
+1. Upload a 4K file to YouTube from a computer browser. Choose **Unlisted** or **Public**. The 4K master (`video/iron-council-demo-4k-master.mp4`, 303.6 MB, link in chat) is best; the GitHub 4K copy (`video/iron-council-demo-4k.mp4`, 77.8 MB) also works. Do not upload the 43 MB 1080p copy. Vimeo works too.
 2. Title: `The Iron Council — 2-minute demo (Arioron Think 2026)`.
 3. Upload `video/iron-council-demo.srt` as subtitles. The SRT carries the full narration.
 4. Wait for the 2160p version to finish processing. In the player's quality menu choose **2160p** and check fullscreen and theatre mode.

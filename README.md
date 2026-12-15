@@ -39,9 +39,12 @@ More in [`submission/media/`](submission/media/).
 
 ## Demo video
 
-**[Download the 4K master →](https://github.com/ashtonfang1/arioron-think-2026/releases/download/demo-4k-master/iron-council-demo-4k.mp4)** — 2:18, 3840×2160, 30 fps, H.264 High@5.1, BT.709, video 17.3 Mbps, AAC stereo, −14.0 LUFS, 303.6 MB. Upload this file to YouTube. A recorded run ends at 305 points, standing 1 of 7, with 1 betrayal.
+Two 4K encodes of the same 2:18 cut, for YouTube:
 
-The repo keeps a compact 1080p copy: [`submission/video/iron-council-demo.mp4`](submission/video/iron-council-demo.mp4) (2:18, 1920×1080, 43 MB). Subtitles: [`iron-council-demo.srt`](submission/video/iron-council-demo.srt). The cut, voice, soundtrack and YouTube upload notes are in [`submission/video/README.md`](submission/video/README.md).
+- **4K master** (`iron-council-demo-4k-master.mp4`) — 3840×2160, 30 fps, H.264 High@5.1, BT.709, video 17.3 Mbps, AAC stereo, −14.0 LUFS, 303.6 MB. This is the highest-quality file for YouTube. It is above GitHub's 100 MB file limit, so it is kept outside git.
+- **4K copy in this repo** — [`submission/video/iron-council-demo-4k.mp4`](submission/video/iron-council-demo-4k.mp4) (77.8 MB, 4.2 Mbps video, same audio). It also gives YouTube a 2160p stream.
+
+A recorded run ends at 305 points, standing 1 of 7, with 1 betrayal. The repo also keeps a compact 1080p copy: [`submission/video/iron-council-demo.mp4`](submission/video/iron-council-demo.mp4) (2:18, 1920×1080, 43 MB). Subtitles: [`iron-council-demo.srt`](submission/video/iron-council-demo.srt). The cut, voice, soundtrack and YouTube upload notes are in [`submission/video/README.md`](submission/video/README.md).
 
 ## Run it locally
 

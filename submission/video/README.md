@@ -1,18 +1,20 @@
 # Demo video
 
-Two encodes of the same 2:18 cut (4141 frames):
+Three encodes of the same 2:18 cut (4141 frames):
 
-| File | Size | Picture | Sound | Use it for |
-| --- | --- | --- | --- | --- |
-| **`iron-council-demo-4k.mp4`** | **303.6 MB** | 3840×2160, 30 fps, H.264 High@5.1, BT.709, video 17.3 Mbps | AAC-LC stereo 48 kHz, 320 kbps, −14.0 LUFS, true peak −3.0 dBFS | **YouTube / Vimeo upload. This is the master.** |
-| `iron-council-demo.mp4` | 43 MB | 1920×1080, 30 fps, H.264 High, video 2.4 Mbps | AAC mono 48 kHz, −16.6 LUFS, true peak −1.5 dB | Compact local copy and repo fallback |
+| File | Where | Size | Picture | Sound | Use it for |
+| --- | --- | --- | --- | --- | --- |
+| **`iron-council-demo-4k-master.mp4`** | Workspace file (above GitHub's 100 MB limit; link in chat) | **303.6 MB** | 3840×2160, 30 fps, H.264 High@5.1, BT.709, video 17.3 Mbps | AAC-LC stereo 48 kHz (320 kbps target), −14.0 LUFS, true peak −3.0 dBFS | **Best master for YouTube / Vimeo.** |
+| `iron-council-demo-4k.mp4` | GitHub `main`, `submission/video/` | 77.8 MB | 3840×2160, 30 fps, H.264 High@5.1, BT.709, video 4.2 Mbps | AAC-LC stereo 48 kHz, −14.0 LUFS, true peak −3.0 dBFS | 4K copy to download from GitHub. It also gets YouTube's 2160p stream. |
+| `iron-council-demo.mp4` | GitHub `main`, `submission/video/` | 43 MB | 1920×1080, 30 fps, H.264 High, video 2.4 Mbps | AAC mono 48 kHz, −16.6 LUFS, true peak −1.5 dB | Compact local copy and repo fallback. Do not upload this one for the final video. |
 
-**Download the 4K master:**
-https://github.com/ashtonfang1/arioron-think-2026/releases/download/demo-4k-master/iron-council-demo-4k.mp4
+**Download the 4K copy from GitHub:**
+https://raw.githubusercontent.com/ashtonfang1/arioron-think-2026/main/submission/video/iron-council-demo-4k.mp4
 
-The master is 304 MB, above GitHub's 100 MB file limit, so it lives in
-[GitHub Releases](https://github.com/ashtonfang1/arioron-think-2026/releases/tag/demo-4k-master)
-(tag `demo-4k-master`). A copy is also in `submission/video/` in the workspace.
+The 303.6 MB master is above GitHub's 100 MB file limit, so it is not in git; it is
+linked in the chat. The 77.8 MB copy in the repo is a second H.264 encode of the same
+4K picture with the same audio stream. Both are 4K and make YouTube create the 2160p
+stream. Use the master when you can: it has about four times the video bitrate.
 
 **Subtitles:** `iron-council-demo.srt`
 **Poster:** `poster.jpg`
@@ -20,20 +22,23 @@ The master is 304 MB, above GitHub's 100 MB file limit, so it lives in
 ## Why 4K
 
 YouTube re-encodes every upload. The earlier 43 MB file is 1080p at about 2.4 Mbps, so
-YouTube served a low-bitrate stream that looks soft in fullscreen and theatre mode. The
-4K master gives YouTube a 2160p upload at 17.3 Mbps: it gets the 2160p stream (VP9/AV1,
-four times the pixels of 1080p) and a cleaner 1080p stream for screens that pick it.
-**Upload the 4K master, not the 43 MB copy.**
+YouTube served a low-bitrate stream that looks soft in fullscreen and theatre mode. A
+4K upload at 17.3 Mbps (master) or 4.2 Mbps (repo copy) makes YouTube create the 2160p
+stream (VP9/AV1, four times the pixels of 1080p) and a cleaner 1080p stream for screens
+that pick it. **Upload a 4K file, not the 43 MB copy.**
 
 - **2:18.03** (138.008 s), 4141 frames, 3840×2160, 30 fps, H.264 High@5.1, yuv420p,
-  BT.709 limited range, 17.3 Mbps video. One lossy encode from the best sources, with
-  `moov` at the front (fast start).
+  BT.709 limited range, fast start (`moov` at the front).
+- **4K master:** video 17.3 Mbps (17.6 Mbps overall), AAC-LC stereo 48 kHz (320 kbps
+  target), **−14.0 LUFS**, LRA 4.5 LU, true peak −3.0 dBFS. One lossy encode from the
+  best sources.
+- **4K copy in the repo:** video 4.2 Mbps (4.5 Mbps overall), 77.8 MB. It is a second
+  H.264 encode of the master (CRF 23, preset medium) with the master's audio stream
+  copied unchanged, made to fit under GitHub's 100 MB file limit.
 - **Picture sources:** motion sections are rendered at 4K from 2400×1350 frames. Live
   sections come from the 1280×720 screen recording of the run; they are upscaled cleanly
   with Lanczos and a mild luma sharpen, so they keep every detail the recording has.
   The progress bar and light sweep are drawn at 4K.
-- **Sound:** AAC-LC stereo 48 kHz (320 kbps target), **−14.0 LUFS**, LRA 4.5 LU, true
-  peak −3.0 dBFS (YouTube's playback target is −14 LUFS).
 - **Voice:** **en-US-AndrewNeural** at −12% (a free Microsoft Edge neural voice).
   The SRT has the full narration (19 cues). On-screen text is part of the motion
   graphics and the live site's own interface.
@@ -67,9 +72,10 @@ four times the pixels of 1080p) and a cleaner 1080p stream for screens that pick
 
 ## Upload to YouTube
 
-1. Download the **4K master** (`iron-council-demo-4k.mp4`, 303.6 MB) from the release
-   link above. Upload the file directly from a computer browser in YouTube Studio
-   (`studio.youtube.com`). Do not send it through chat apps.
+1. Pick a 4K file: the **master** `iron-council-demo-4k-master.mp4` (303.6 MB, link in
+   chat) is best; the GitHub 4K copy `iron-council-demo-4k.mp4` (77.8 MB, raw link
+   above) also works. Upload the file directly from a computer browser in YouTube
+   Studio (`studio.youtube.com`). Do not send it through chat apps.
 2. Choose **Unlisted** or **Public**. Title:
    `The Iron Council — 2-minute demo (Arioron Think 2026)`.
 3. Description (copy this):
