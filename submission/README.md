@@ -2,21 +2,21 @@
 
 Deadline: **17 Dec 2026, 6:00 am EST**. Submit early.
 
-You are on the **Project details** step (step 2 of 4). Every field is ready to paste
+You are on the **Project details** step (step 3 of 4). Every field is ready to paste
 except the video link: Devpost wants a YouTube or Vimeo URL, and that upload needs
-your account. After this page, press **Save & continue**, add yourself if the team
-step asks, then press **Submit** on the last step.
+your account. After this page, press **Save & continue**, answer any questions in
+step 4 (Additional details), then press **Submit**.
 
 ## Fields, in form order
 
 | Field | What to paste |
 | --- | --- |
-| **Project name** (step 1) | `Iron Council` |
-| **Elevator pitch** (step 1) | `Ten rounds. Six rivals. One throne. A game of trust, pacts and betrayal. Keep your word — or break it and take the crown. Engraved, printed, and playable in minutes.` (165 characters) |
+| **Project name** (step 2) | `Iron Council` |
+| **Elevator pitch** (step 2) | `Ten rounds. Six rivals. One throne. A game of trust, pacts and betrayal. Keep your word — or break it and take the crown. Engraved, printed, and playable in minutes.` (165 characters) |
 | **Project story → About the project** | The whole of `about.md` |
 | **Built with** | The 15 lines in `built-with.txt`, one tag at a time |
 | **Try it out links** | Both links in `links.md`: the live demo, then the GitHub repo |
-| **Project media → Image gallery** | Download `iron-council-gallery.zip` once, unzip it, and upload the nine JPGs together in Devpost. Order and captions: `media/README.md`. `01-front-page.jpg` goes first (thumbnail) |
+| **Project media → Image gallery** | One download: `iron-council-gallery.zip` (nine JPGs, 3.2 MB). Steps and upload order: `media/README.md`. `01-front-page.jpg` goes first (thumbnail) |
 | **Video demo link** | Upload `video/iron-council-demo.mp4` (2:18, 1080p, 43 MB) to YouTube as Unlisted or Public, add `video/iron-council-demo.srt` as subtitles, then paste the link. Title and description are in `video/README.md` |
 
 ## Before you press submit
@@ -28,7 +28,7 @@ step asks, then press **Submit** on the last step.
 - [ ] Both **Try it out** links open in a private window: the live demo and the GitHub repo.
 - [ ] Every name, house and plate is original. No show art, logos or footage.
 - [ ] The text does not claim live VexAI or VexAPI use. It says the opposite, clearly.
-- [ ] You are added as the only team member.
+- [ ] Step 1 (Manage team) lists you as the only member.
 - [ ] You pressed **Submit**, not just Save.
 
 ## One-minute path for a judge
