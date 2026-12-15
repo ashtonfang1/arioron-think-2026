@@ -12,7 +12,7 @@ Built for [Arioron Think 2026](https://arioron-think-2026.devpost.com/).
 
 ## What it is
 
-You sit on a council of seven. Over ten sittings you choose one motion a round: forge an alliance, marry into a house, raise taxes, send spies, declare war, show mercy, or betray. Four meters run the realm: treasury, legions, faith and renown. Each rival keeps one private number — trust in you, from −100 to 100.
+You sit on a council of seven. Over ten sittings you choose one of twelve motions a round: forge an alliance, seize the Borderlands, raise taxes, hold a great feast, fortify the castles, send spies, marry into a house, declare war, negotiate, betray, honor a pact, or show mercy. Four meters run the realm: treasury, legions, faith and renown. Each rival keeps one private number — trust in you, from −100 to 100.
 
 At the end, the highest council score takes the chair:
 
@@ -22,8 +22,8 @@ Only positive trust pays. Every broken promise is printed on the result sheet.
 
 ## Why it is different
 
-- **The rivals are not a language model.** Each of the six rivals has one of six tempers and a table of weights over twelve motions. The weights move with the state. The dossier prints the exact odds: at the first sitting, Silas Quill is "Send Spies 33% likely. Then Betray 27%."
-- **The numbers are checked.** Before you seal a turn, the order sheet shows the exact effect. `npm run verify:preview` runs the real resolver for all twelve motions and both branches of every random motion.
+- **The rivals are not a language model.** Each of the six rivals has one of six tempers and a table of weights over twelve motions. The weights move with the state. The dossier prints the exact odds: at the first sitting, Silas Quill reads "Send Spies 33% likely", then "Then Betray (27%)."
+- **The numbers are checked.** Before you seal a turn, the preview shows the exact effect. `npm run verify:preview` runs the real resolver for all twelve motions and both branches of every random motion.
 - **No backend, no account.** A live run, your edited council and the last twenty results stay in `localStorage`. Fonts are self-hosted and the app makes no third-party requests.
 - **A printed look.** Halftone paper, wax seals, hairline rules, and original engraved plates and portraits in one cream-and-ink palette.
 - **An editable court.** Rename the rivals, change their tempers, pick 2 to 8 rivals and 4 to 20 rounds, then share the court as a small JSON file.

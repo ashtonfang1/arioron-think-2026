@@ -18,7 +18,7 @@ Only positive trust pays. Every broken promise is printed on the result sheet.
 
 The rivals are not a language model. Each has one of six tempers — charming, warmonger, greedy, pious, schemer, honorable — and a table of weights over the twelve motions. The weights move with the state: a thin treasury pushes taxes, a pact adds honour and betrayal, hostility pushes war, and your weakness invites border raids. One weighted draw per rival per round.
 
-The game shows you the math. At the first sitting, a dossier prints “Send Spies: 33% likely. Then Betray: 27%.” The odds move with the board. Before you seal a turn, the order sheet gives the exact effect of the motion; upkeep is listed separately. For a risky move it shows both branches and their chances. The preview and the resolver are checked against each other: `npm run verify:preview` runs the real resolver for all twelve motions, and both branches of every random motion. If one number disagrees, the check fails.
+The game shows you the math. At the first sitting, a dossier prints “Send Spies 33% likely” and “Then Betray (27%).” The odds move with the board. Before you seal a turn, the preview gives the exact effect of the motion; upkeep is listed separately. For a risky move it shows both branches and their chances. The preview and the resolver are checked against each other: `npm run verify:preview` runs the real resolver for all twelve motions, and both branches of every random motion. If one number disagrees, the check fails.
 
 Design rule: an opponent may keep secrets. The interface may not.
 

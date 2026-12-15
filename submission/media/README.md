@@ -9,7 +9,7 @@ fields, so the order and the About text carry the meaning.
 | 2 | `02-the-rivals.jpg` | The six rivals: painted photogravure portraits, tempers and power. |
 | 3 | `03-standing-orders.jpg` | The rules as a printed page: the six orders, one line each. |
 | 4 | `04-numbers-first.jpg` | A turn before the seal: exact meter changes, trust +35, a pact for 4 rounds. |
-| 5 | `05-the-dossier.jpg` | Silas Quill's dossier: "Send Spies 33% likely. Then Betray 27%." The weights the game rolls. |
+| 5 | `05-the-dossier.jpg` | Silas Quill's dossier: "Send Spies 33% likely", then "Then Betray (27%)." The weights the game rolls. |
 | 6 | `06-build-a-council.jpg` | Council editor: rounds, starting power, all six rivals editable, JSON in and out. |
 | 7 | `07-the-knife.jpg` | A pact about to break: "Betray → Serafina Vale", trust −45, "Confirm the break". |
 | 8 | `08-the-almanac.jpg` | The Codex: four meters, the round order, the score line by line. |

@@ -4,7 +4,8 @@ Deadline: **17 Dec 2026, 6:00 am EST**. Submit early.
 
 You are on the **Project details** step (step 2 of 4). Every field is ready to paste
 except the video link: Devpost wants a YouTube or Vimeo URL, and that upload needs
-your account.
+your account. After this page, press **Save & continue**, add yourself if the team
+step asks, then press **Submit** on the last step.
 
 ## Fields, in form order
 
@@ -34,13 +35,13 @@ your account.
 
 1. Open the live link and press **Start a run**. The board opens on round 1.
 2. Name **Aldric Stormborn**, choose **Marriage Pact**, read the exact numbers, seal.
-3. Open **Dossier** on **Silas Quill**: at the first sitting, `Send Spies 33% likely. Then Betray 27%.` The odds move with the board; the video's later sitting shows `Betray 36%, then Send Spies 24%`.
+3. Open **Dossier** on **Silas Quill**: at the first sitting it reads `Send Spies 33% likely` and `Then Betray (27%).` The odds move with the board; the video's later sitting shows `Betray 36% likely`, then `Send Spies (24%)`.
 4. On a later round, **Betray** an ally for the full betrayal effect.
 5. Finish the run and read the result sheet, score by score.
 
 ## What was checked
 
-- The live site, the GitHub repo and the raw video link returned HTTP 200 on 15 Dec 2026. The code and video are on `main` at commit `a88694a`.
+- The live site, the GitHub repo and the raw video link returned HTTP 200 on 15 Dec 2026. The code and video are on `main`.
 - `npm run build` passes. `npm run verify:preview` passes all 12 motions and both random branches.
 - A full run was played to the end: score **266**, standing **1 of 7**, "You take the throne".
 - The recorded demo run finished at **305**, standing **1 of 7**, with **1 betrayal**. The video is 1920×1080, 30 fps, 2:18, 43 MB, −16.6 LUFS, true peak −1.5 dB, with the calm en-US-AndrewNeural voice at −12%.
