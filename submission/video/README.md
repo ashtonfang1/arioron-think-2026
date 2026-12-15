@@ -1,16 +1,18 @@
 # Demo video
 
-Three encodes of the same 2:18 cut (4141 frames). The two 4K files are YouTube-ready:
-the title, description (with chapters), tags, 9 chapters and the English captions are
-embedded inside each MP4.
+Three encodes of the same 2:18 cut (4141 frames). Both 4K files carry embedded
+information: the title, description (with chapters), tags, 9 chapters and the English
+captions are stored inside each MP4. YouTube does not read these embedded fields; it
+keeps its own title, description, tags and captions fields separate. The embedded
+information is for players and archives that read MP4 metadata.
 
 | File | Where | Size | Picture | Sound | Use it for |
 | --- | --- | --- | --- | --- | --- |
-| **`iron-council-demo-4k-master.mp4`** | Workspace and [AnonDrop](https://anondrop.net/lci4cdvhg2z6mvxdgi5a) (above GitHub's 100 MB limit) | **303.6 MB** | 3840×2160, 30 fps, H.264 High@5.1, BT.709, video 17.3 Mbps | AAC-LC stereo 48 kHz (320 kbps target), −14.0 LUFS, true peak −3.0 dBFS | **Best master for YouTube / Vimeo. YouTube-ready file.** |
-| `iron-council-demo-4k.mp4` | GitHub `main`, `submission/video/` | 77.8 MB | 3840×2160, 30 fps, H.264 High@5.1, BT.709, video 4.3 Mbps | AAC-LC stereo 48 kHz, −14.0 LUFS, true peak −3.0 dBFS | 4K copy to download from GitHub. YouTube-ready file; check that 2160p is offered. |
+| **`iron-council-demo-4k-master.mp4`** | Workspace and [AnonDrop](https://anondrop.net/lci4cdvhg2z6mvxdgi5a) (above GitHub's 100 MB limit) | **303.6 MB** | 3840×2160, 30 fps, H.264 High@5.1, BT.709, video 17.3 Mbps | AAC-LC stereo 48 kHz (320 kbps target), −14.0 LUFS, true peak −3.0 dBFS | **Best master for YouTube / Vimeo. 4K with embedded info.** |
+| `iron-council-demo-4k.mp4` | GitHub `main`, `submission/video/` | 77.8 MB | 3840×2160, 30 fps, H.264 High@5.1, BT.709, video 4.3 Mbps | AAC-LC stereo 48 kHz, −14.0 LUFS, true peak −3.0 dBFS | 4K copy to download from GitHub. Same 4K picture and embedded info; check that 2160p is offered. |
 | `iron-council-demo.mp4` | GitHub `main`, `submission/video/` | 44.2 MB | 1920×1080, 30 fps, H.264 High, video 2.4 Mbps | AAC mono 48 kHz, −16.6 LUFS, true peak −1.5 dB | Compact local copy and repo fallback. No embedded captions. Do not upload this one for the final video. |
 
-**Download the 4K master (YouTube-ready, 303.6 MB):**
+**Download the 4K master (4K with embedded info, 303.6 MB):**
 https://anondrop.net/lci4cdvhg2z6mvxdgi5a
 
 The AnonDrop page has one **Download** button. The direct download link is
@@ -48,6 +50,7 @@ can: it has about four times the video bitrate.
   `Game demo`, date `2026`, copyright `Original game, art and code. Arioron Think 2026.`
 
 The picture and sound bitstreams were copied unchanged when the information was added.
+The thumbnail is not embedded; it stays in `poster.jpg`.
 
 **Description text (copy this):**
 ```
@@ -125,8 +128,10 @@ screens that pick it. YouTube creates the 2160p version only after processing; c
 
 ## Upload to YouTube
 
-Both 4K files already hold the title, description, tags, chapters and captions. These
-steps set YouTube's separate fields if you want them filled on the page too.
+Both 4K files already hold the title, description, tags, chapters and captions inside the
+MP4. YouTube does not use those embedded fields, so its own fields stay separate; the
+steps below fill them if you want them set on YouTube. The thumbnail is `poster.jpg`,
+not embedded.
 
 1. Pick a 4K file: the **master** `iron-council-demo-4k-master.mp4` (303.6 MB, from
    AnonDrop or the workspace `submission/video/`) is best; the GitHub 4K copy

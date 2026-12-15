@@ -39,7 +39,7 @@ More in [`submission/media/`](submission/media/).
 
 ## Demo video
 
-Two 4K encodes of the same 2:18 cut. The title, description, tags, chapters and English captions are embedded inside both 4K files.
+Two 4K encodes of the same 2:18 cut. The title, description, tags, chapters and English captions are embedded inside both 4K files. YouTube does not read these embedded fields; it keeps its own fields separate.
 
 - **4K master** — [download from AnonDrop](https://anondrop.net/lci4cdvhg2z6mvxdgi5a) (303.6 MB; `iron-council-demo-4k-master.mp4` in the workspace). 3840×2160, 30 fps, H.264 High@5.1, BT.709, video 17.3 Mbps, AAC stereo, −14.0 LUFS. Highest quality. It is above GitHub's 100 MB file limit, so it is kept outside git.
 - **4K copy in this repo** — [`submission/video/iron-council-demo-4k.mp4`](submission/video/iron-council-demo-4k.mp4) (77.8 MB, 4.3 Mbps video, same audio). Upload either 4K file and check that the player's quality menu offers 2160p.
