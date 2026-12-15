@@ -38,9 +38,18 @@
 
 1. Upload the MP4 to YouTube. Choose **Unlisted** or **Public**. Vimeo works too.
 2. Set the title: `The Iron Council — 2-minute demo (Arioron Think 2026)`.
-3. Upload `iron-council-demo.srt` as subtitles (YouTube: Subtitles → Add).
-4. Paste the video link in the Devpost **Video demo link** field.
-5. Open the link in a private window to check it plays.
+3. Description (copy this):
+   ```
+   Ten rounds. Six rivals. One throne. A single-player game of power, alliances and betrayal, where every rival's odds are printed for you to read.
+
+   Play free in your browser (about five minutes, no sign-up): https://iron-council-c1th9z.freebuff.site
+   Source, screenshots and captions: https://github.com/ashtonfang1/arioron-think-2026
+
+   Built for Arioron Think 2026.
+   ```
+4. Upload `iron-council-demo.srt` as subtitles (YouTube: Subtitles → Add).
+5. Paste the video link in the Devpost **Video demo link** field.
+6. Open the link in a private window to check it plays.
 
 `poster.jpg` is the "Crown Kept · 305" verdict ring from the video (1:53.9). Use it as the
 video thumbnail if YouTube asks.
